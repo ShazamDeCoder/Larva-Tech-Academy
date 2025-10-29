@@ -6,7 +6,7 @@ const ContactSection = () => {
     <section className="flex justify-center bg-white py-12 md:py-20 px-4">
       <div className="max-w-6xl w-full flex flex-col md:flex-row items-center gap-8">
         {/* Left: Image */}
-        <div className="w-full md:w-1/2 h-[500px] rounded-2xl overflow-hidden">
+        <div className="hidden md:block w-full md:w-1/2 h-[500px] rounded-2xl overflow-hidden">
           <img
             src={contactImage}
             alt="Contact team"

@@ -1,0 +1,10 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="64" height="64" rx="32" fill="url(#paint0_linear_2_828)"/>
+<path d="M32 42C26.4771 42 22 37.5228 22 32C22 26.4771 26.4771 22 32 22C37.5228 22 42 26.4771 42 32C42 37.5228 37.5228 42 32 42ZM32 40C36.4183 40 40 36.4183 40 32C40 27.5817 36.4183 24 32 24C27.5817 24 24 27.5817 24 32C24 36.4183 27.5817 40 32 40ZM33 32H37V34H31V27H33V32Z" fill="white"/>
+<defs>
+<linearGradient id="paint0_linear_2_828" x1="32" y1="0" x2="32" y2="64" gradientUnits="userSpaceOnUse">
+<stop stop-color="#7A5DA8"/>
+<stop offset="1" stop-color="#F39821"/>
+</linearGradient>
+</defs>
+</svg>
